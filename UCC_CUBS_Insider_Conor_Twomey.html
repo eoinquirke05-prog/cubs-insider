@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UCC CUBS Insider — Conor Twomey</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #fafaf8;
+      color: #1a1a1a;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(160deg, #1b2a4a 0%, #0f1926 60%, #162035 100%);
+      color: #ffffff;
+      padding: 80px 40px 60px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: radial-gradient(ellipse at 30% 20%, rgba(200,170,100,0.08) 0%, transparent 60%);
+    }
+
+    .hero-label {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 48px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+      position: relative;
+    }
+
+    .hero .subtitle {
+      font-size: 17px;
+      font-weight: 400;
+      color: rgba(255,255,255,0.65);
+      max-width: 520px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    /* UCC badge */
+    .ucc-crest {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 8px;
+      padding: 8px 16px;
+      margin-top: 28px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      position: relative;
+    }
+
+    .ucc-crest .dot {
+      width: 6px; height: 6px;
+      background: #c8a855;
+      border-radius: 50%;
+    }
+
+    /* Article */
+    .article {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 60px 24px 80px;
+    }
+
+    /* Section */
+    .section {
+      margin-bottom: 56px;
+    }
+
+    .section-number {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #9a8a5c;
+      margin-bottom: 8px;
+    }
+
+    .section h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 28px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin-bottom: 20px;
+      letter-spacing: -0.3px;
+      line-height: 1.3;
+    }
+
+    .question {
+      font-size: 16px;
+      font-style: italic;
+      color: #555;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      padding-left: 20px;
+      border-left: 3px solid #c8a855;
+    }
+
+    .section p {
+      font-size: 16px;
+      color: #2d2d2d;
+      margin-bottom: 16px;
+      line-height: 1.85;
+    }
+
+    .section p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Scaffold note */
+    .scaffold-note {
+      background: #fff8e6;
+      border: 1px solid #f0dfa0;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #8a7030;
+    }
+
+    /* Pull quote */
+    .pull-quote {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 22px;
+      line-height: 1.5;
+      color: #1b2a4a;
+      text-align: center;
+      padding: 32px 24px;
+      margin: 40px 0;
+      border-top: 1px solid #e0dcd0;
+      border-bottom: 1px solid #e0dcd0;
+      font-style: italic;
+    }
+
+    /* Section divider */
+    .divider {
+      width: 40px;
+      height: 2px;
+      background: #c8a855;
+      margin: 48px auto;
+    }
+
+    /* Footer */
+    .article-footer {
+      text-align: center;
+      padding: 40px 24px;
+      border-top: 1px solid #e8e6e0;
+      background: #f5f4f0;
+    }
+
+    .article-footer p {
+      font-size: 13px;
+      color: #888;
+      line-height: 1.6;
+    }
+
+    .article-footer a {
+      color: #1b2a4a;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 56px 24px 44px; }
+      .hero h1 { font-size: 34px; }
+      .section h2 { font-size: 24px; }
+      .pull-quote { font-size: 19px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="hero-label">UCC CUBS Insider</div>
+    <h1>Conor Twomey</h1>
+    <div class="subtitle">Co-Founder & CEO, AI One</div>
+    <div class="ucc-crest">
+      <span class="dot"></span>
+      BSc Financial, Mathematical & Actuarial Sciences, UCC (2008)
+    </div>
+  </div>
+
+  <div class="article">
+
+    <!-- Section 1 -->
+    <div class="section">
+      <div class="section-number">Section 1</div>
+      <h2>On AI & the Problem AI One Is Solving</h2>
+      <div class="question">AI is full of bold promises right now and the market is flooded with AI wrappers dressed up as solutions. Where do you think the gap is widest between what enterprises are being sold and what AI can actually deliver today &mdash; and how does AI One sit in that gap?</div>
+      <p>The gap is context. Everyone is selling the brain &mdash; bigger models, more parameters, faster inference &mdash; but almost nobody is solving the thing that actually makes AI useful inside a big company: does it understand your business?</p>
+      <p>Here&rsquo;s a simple way to think about it. I&rsquo;m a fitness geek &mdash; I&rsquo;ve got a Whoop, an Apple Watch, the lot. If I take all of my electronic health records &mdash; maybe 40 PDFs and spreadsheets &mdash; and pass them into ChatGPT, I don&rsquo;t even need to tell it what it&rsquo;s looking at. It figures out that it&rsquo;s Conor Twomey, early 40s, reasonably healthy, probably needs to eat less red meat based on his LDL levels. Brilliant. It just works.</p>
+      <p>Now do that for 10 people. You&rsquo;ve got maybe 200 documents, and suddenly you need to guide the AI &mdash; tell it what you&rsquo;re looking for, write specific instructions. That&rsquo;s what the industry calls prompt engineering. Scale it to a thousand people, or ten thousand, and you&rsquo;re dealing with millions of documents. The AI&rsquo;s context window &mdash; the amount of information it can hold in its head at any one time &mdash; gets saturated. And when that happens, the AI starts to hallucinate, miss things, and give you three different answers to the same question. People have tried to solve this with what they call context engineering &mdash; spending a huge amount of time and effort staging and guiding how information gets fed into the AI. But it doesn&rsquo;t scale. You can&rsquo;t throw people at this problem forever.</p>
+      <p>What we&rsquo;ve built at AI One is a software-based approach. Instead of trying to cram everything into the AI, we sit between the AI and all the systems a company already runs. Our software connects to those systems, figures out what means what across all of them, makes sure the right people can see the right things, and delivers only the precise context the AI needs for each specific task. We do it without asking anyone to rip out what they&rsquo;ve already got, and we deploy entirely inside the customer&rsquo;s own environment &mdash; their cloud, their rules, nothing leaves.</p>
+      <p>85% of enterprise AI projects fail &mdash; not because the AI isn&rsquo;t smart enough, but because nobody solved the context problem. That&rsquo;s the problem we solve.</p>
+    </div>
+
+    <div class="pull-quote">&ldquo;85% of enterprise AI projects fail &mdash; not because the AI isn&rsquo;t smart enough, but because nobody gave it the context to be useful.&rdquo;</div>
+
+    <div class="divider"></div>
+
+    <!-- Section 2 -->
+    <div class="section">
+      <div class="section-number">Section 2</div>
+      <h2>On Building in AI as a Founder</h2>
+      <div class="question">You spent fifteen years building enterprise technology before co-founding AI One. What did that experience teach you that you couldn&rsquo;t have learned by jumping straight into founding something in your 20s?</div>
+      <p>Patience, and the humility to know what you don&rsquo;t know. My first job out of college was as a developer, building real-time analytics systems inside Tier 1 investment banks. I didn&rsquo;t think of myself as someone who&rsquo;d eventually run a company. I just wanted to build things that worked under pressure.</p>
+      <p>Over fifteen years I got to see every layer of how technology actually gets adopted inside massive organisations. I built trading and risk systems at Citi, Goldman Sachs, and Morgan Stanley. I helped design digital-twin and track-side strategy platforms at Aston Martin Red Bull Racing in Formula One. I saw what makes CIOs say yes and what makes them stall. I learned that the hardest part of enterprise technology isn&rsquo;t building it &mdash; it&rsquo;s surviving the procurement process, the politics, and the sheer inertia of systems that have been running since before you were born. You can&rsquo;t learn that from a textbook.</p>
+      <p>Later in my career I ran AI strategy and built partnerships with Microsoft, AWS, Google Cloud, and NVIDIA. Those relationships didn&rsquo;t happen because I had a great pitch deck. They happened because I&rsquo;d spent a decade in the trenches with their customers. When I walked into a room, I knew how the systems actually worked, not just how they were supposed to work.</p>
+      <p>If I&rsquo;d tried to start AI One at 25, I would&rsquo;ve built something clever but brittle &mdash; a solution looking for a problem. The fifteen years gave me the scars to know where the real problems are, the relationships to get in the door, and the temperament to handle the fact that enterprise sales cycles can take longer than some startups last.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Section 3 -->
+    <div class="section">
+      <div class="section-number">Section 3</div>
+      <h2>On Mentorship in the AI Era</h2>
+      <div class="question">You do a lot of mentorship and talk about building your career compass through people and experiences. For someone starting out today, how does AI change that advice &mdash; does having a powerful tool that can answer almost any question make mentors more or less important?</div>
+      <p>More important. Dramatically more important. And I know that sounds counterintuitive.</p>
+      <p>AI is extraordinary at answering questions. It can tell you how to structure a financial model, how to write a cover letter, how to debug your code. But it can&rsquo;t tell you whether you should be building financial models in the first place. It can&rsquo;t sit across from you at a coffee and say, &ldquo;I can see you light up when you talk about this thing &mdash; have you considered that might be the signal?&rdquo; That&rsquo;s what mentors do. They don&rsquo;t give you answers. They give you calibration.</p>
+      <p>The risk with AI tools is that they can make you feel productive without being purposeful. You can optimise the wrong thing very efficiently. A good mentor helps you avoid that trap &mdash; they help you figure out what questions to ask, not just how to answer them.</p>
+      <p>I serve on the UCC Alumni board and I&rsquo;m a board member of GOAL USA, and in both settings what I see is that the most impactful guidance is always relational, not informational. Someone telling you &ldquo;I went through something similar and here&rsquo;s what I wish I&rsquo;d known&rdquo; will always be worth more than the best-crafted AI response. Because it comes with skin in the game.</p>
+      <p>My advice to anyone starting out: use AI relentlessly as a tool. But build your compass through people. Find mentors who&rsquo;ve failed at things, not just succeeded. The texture of experience is the one thing AI can&rsquo;t replicate.</p>
+    </div>
+
+    <div class="pull-quote">&ldquo;AI tools can make you feel productive without being purposeful. You can optimise the wrong thing very efficiently.&rdquo;</div>
+
+    <div class="divider"></div>
+
+    <!-- Section 4 -->
+    <div class="section">
+      <div class="section-number">Section 4</div>
+      <h2>The Career Compass in Practice</h2>
+      <div class="question">You&rsquo;ve talked about using every interaction to test whether it points toward joy or away from it. Looking back, what was the interaction or experience that gave you the clearest signal &mdash; the one that most definitively pointed you toward where you are now?</div>
+      <p>I wrote a piece for UCC a couple of years ago where I talked about building your career compass &mdash; the idea that not every step feels right at the time, but each one builds strength and expertise if you pay attention to what energises you and what drains you. I said then that I was 37 and still wasn&rsquo;t sure where I was headed. That was honest. But looking back, there were signals I should have spotted earlier.</p>
+      <p>The clearest one came when I was working on real-time trading systems inside a major bank. We&rsquo;d hit a wall &mdash; the kind of problem that doesn&rsquo;t have an off-the-shelf answer. The data was fragmented across dozens of systems, nobody agreed on definitions, and the technology team and the business were talking past each other. I remember the feeling: not frustration, but genuine excitement. Everyone else wanted to leave the meeting. I wanted to stay. I wanted to pull the problem apart and figure it out.</p>
+      <p>That was the signal. When the hardest version of the problem is the one that energises you, you&rsquo;re in the right place. The complexity of how enterprises actually work, the messiness of real data, the politics of getting something adopted &mdash; all of that was the part other people wanted to skip. For me, it was the whole point.</p>
+      <p>I&rsquo;d encourage any student reading this to do what I tell my mentees at UCC: speak to as many professionals as you can across as many industries as possible before you graduate. Not to find the perfect job, but to calibrate your compass. A small conversation can have a major impact on your initial career journey. You don&rsquo;t need to know where you&rsquo;re going. You just need to pay attention to what lights you up and what doesn&rsquo;t. That&rsquo;s what eventually led me to AI One &mdash; I&rsquo;d seen the same problem a hundred times, brilliant technology failing because no one had connected it to the reality of how the business worked. The compass wasn&rsquo;t pointing me toward AI as a buzzword. It was pointing me toward the hard, unglamorous infrastructure that makes AI actually useful. And once I saw that clearly, the decision to build the company felt less like a leap and more like the obvious next step.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Section 5 -->
+    <div class="section">
+      <div class="section-number">Section 5</div>
+      <h2>On What&rsquo;s Next</h2>
+      <div class="question">AI One just closed an $11 million raise. What does success look like in three years &mdash; and is the destination any clearer now than it was when you finished college during the financial crisis?</div>
+      <p>When I graduated from UCC in 2008, the world was falling apart. Lehman had just collapsed. The Celtic Tiger was done. Every plan anyone had made six months earlier was suddenly irrelevant. And you know what? That turned out to be one of the best things that could&rsquo;ve happened to me. Because it taught me early that the destination is never clear, and that&rsquo;s fine. What matters is that you&rsquo;re moving toward work that means something to you, with people you trust, and solving problems that are real.</p>
+      <p>The $11 million raise was a milestone, not a destination. It lets us do three things: make the product stronger so it can handle the most complex companies in the world, grow the team &mdash; we&rsquo;re twenty people now and hiring across engineering and go-to-market &mdash; and get AI One into more Fortune 500 organisations across financial services, healthcare, energy, and private equity.</p>
+      <p>Success in three years? We want every large company running AI to have our layer underneath it. Not something they&rsquo;re evaluating &mdash; something they can&rsquo;t run without.</p>
+      <p>Is it clearer than 2008? Honestly, yes &mdash; but not because the market is predictable. It&rsquo;s because I&rsquo;ve done enough reps to trust the process. The financial crisis taught me to keep moving when the ground is shifting. Building AI One in the middle of the biggest technology shift since the internet feels remarkably similar &mdash; except this time I&rsquo;ve got the team, the capital, and seventeen years of knowing where the problems actually are.</p>
+    </div>
+
+    <div class="pull-quote">&ldquo;The destination is never clear, and that&rsquo;s fine. What matters is that you&rsquo;re moving toward work that means something to you, with people you trust, and solving problems that are real.&rdquo;</div>
+
+    <div class="divider"></div>
+
+    <!-- Section 6 -->
+    <div class="section">
+      <div class="section-number">Section 6</div>
+      <h2>Cork to New York</h2>
+      <div class="question">You&rsquo;re a Cork man building a company in New York. Does where you&rsquo;re from shape how you operate in a city like that &mdash; and is there anything about the Irish way of doing business or building relationships that gives you an edge, or maybe a blind spot, in the US market?</div>
+      <p>Absolutely it shapes how I operate. Cork gives you a certain irreverence &mdash; we call ourselves the real capital for a reason. There&rsquo;s a confidence that comes from growing up in a place that punches above its weight, that&rsquo;s always had a chip on its shoulder in the best possible way. You learn early that you don&rsquo;t need permission to back yourself.</p>
+      <p>In New York, that translates well. This city respects directness, and Cork people are nothing if not direct. We say what we mean, we don&rsquo;t over-engineer the conversation, and we&rsquo;re comfortable being in a room where we&rsquo;re not the biggest name. I&rsquo;ve been in meetings with some of the largest financial institutions in the world, and the thing that opens doors isn&rsquo;t the pitch deck &mdash; it&rsquo;s the ability to be straight with people. Irish people are naturally good at that. We build trust fast because we&rsquo;re not performing.</p>
+      <p>The Irish network in New York is also genuinely extraordinary. It&rsquo;s deep, it&rsquo;s warm, and it&rsquo;s practical. People help because they want to, not because they&rsquo;re keeping score. That matters enormously when you&rsquo;re building something from scratch.</p>
+      <p>Blind spots? I&rsquo;d say the Irish tendency toward modesty can hurt you in a market that rewards bold storytelling. Americans are comfortable saying &ldquo;we&rsquo;re the best in the world at this&rdquo; in a way that can feel unnatural to someone from Cork. I&rsquo;ve had to learn that being direct about your capabilities isn&rsquo;t arrogance &mdash; it&rsquo;s clarity. If you don&rsquo;t tell people what you&rsquo;re great at, they&rsquo;ll assume you&rsquo;re not.</p>
+      <p>But the foundation is Cork, UCC, the whole experience of growing up in Ireland. I serve on the UCC Alumni board because I genuinely believe that connection matters. The education I got there &mdash; the mathematical rigour, the critical thinking, the willingness to question everything &mdash; that&rsquo;s the bedrock. And I work with Achilles International as a guide for blind and disabled athletes because Cork taught me that community isn&rsquo;t something you talk about. It&rsquo;s something you show up for.</p>
+    </div>
+
+  </div>
+
+  <div class="article-footer">
+    <p>UCC CUBS Insider &mdash; <a href="https://www.ucc.ie/en/cubs/">CUBS, University College Cork</a></p>
+  </div>
+
+</body>
+</html>
